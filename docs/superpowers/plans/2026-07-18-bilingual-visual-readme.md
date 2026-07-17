@@ -226,8 +226,8 @@ For each image, include:
 
 ![<中文用途> / <English short name>](assets/examples/<file>.webp)
 
-**需求 / Brief**  
-<Chinese brief>  
+**需求 / Brief**
+<Chinese brief>
 <Natural English equivalent>
 
 **设计决策 / Design decisions**
@@ -235,8 +235,8 @@ For each image, include:
 - <narrative contradiction>
 - <three visible anchors>
 
-**能力证明 / What this demonstrates**  
-<Chinese capability statement>  
+**能力证明 / What this demonstrates**
+<Chinese capability statement>
 <English capability statement>
 
 <details>
