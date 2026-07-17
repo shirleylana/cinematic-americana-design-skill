@@ -36,8 +36,8 @@ Before this update, `README.md` is English-only and contains no rendered example
 
 ## Final verification
 
-- Manifest count: Pending
-- README `<details>` count: Pending
-- README link check: Pending
-- Skill validator: Pending
-- Remote GitHub rendering: Pending
+- Manifest count: Pass — 6 decodable WebP files, all below 1.5 MB.
+- README `<details>` count: Pass — 6 opening and 6 closing tags.
+- README link check: Pass — 6 unique relative asset paths and every file exists.
+- Skill validator: Pass — official validator returned `Skill is valid!`.
+- Remote GitHub rendering: Pending publication.
