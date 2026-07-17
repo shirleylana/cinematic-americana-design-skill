@@ -29,8 +29,8 @@ Before this update, `README.md` is English-only and contains no rendered example
 |---|---:|---:|---|---|
 | Desert Noir phone wallpaper | 853×1844 | 168,158 B | Calm clock/dock zones; outdoor monochrome, roadside evidence, and original person-free scene; no text or protected material | Pass |
 | Cinematic Americana desktop wallpaper | 1586×992 | 157,002 B | Monumental symmetry, calm icon edges, isolated chrome chair, and restrained red evidence; no text or protected material | Pass after one timed-out generation retry |
-| Technicolor Dream film poster | Pending | Pending | Pending | Pending |
-| Intimate Americana music poster | Pending | Pending | Pending | Pending |
+| Technicolor Dream film poster | 1024×1536 | 89,784 B | Exact title; clear hierarchy; travel-window, flowers, moon, and turquoise/coral/cream anchors; original person-free composition | Pass |
+| Intimate Americana music poster | 1024×1536 | 182,992 B | Exact title; quiet literary hierarchy; porch, candle, denim, empty chair, and anonymous archive evidence; no protected material | Pass |
 | Coastal Painterly portfolio web mockup | Pending | Pending | Pending | Pending |
 | Technicolor Dream shop web mockup | Pending | Pending | Pending | Pending |
 
