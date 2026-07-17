@@ -27,8 +27,8 @@ Before this update, `README.md` is English-only and contains no rendered example
 
 | Asset | Dimensions | Size | Visual and text checks | Verdict |
 |---|---:|---:|---|---|
-| Desert Noir phone wallpaper | Pending | Pending | Pending | Pending |
-| Cinematic Americana desktop wallpaper | Pending | Pending | Pending | Pending |
+| Desert Noir phone wallpaper | 853×1844 | 168,158 B | Calm clock/dock zones; outdoor monochrome, roadside evidence, and original person-free scene; no text or protected material | Pass |
+| Cinematic Americana desktop wallpaper | 1586×992 | 157,002 B | Monumental symmetry, calm icon edges, isolated chrome chair, and restrained red evidence; no text or protected material | Pass after one timed-out generation retry |
 | Technicolor Dream film poster | Pending | Pending | Pending | Pending |
 | Intimate Americana music poster | Pending | Pending | Pending | Pending |
 | Coastal Painterly portfolio web mockup | Pending | Pending | Pending | Pending |
