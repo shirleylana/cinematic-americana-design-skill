@@ -1,0 +1,43 @@
+# README Visual Gallery Evaluation
+
+## Failing baseline
+
+Before this update, `README.md` is English-only and contains no rendered examples. It provides no per-example brief, design decisions, or capability proof, so a visitor cannot visually evaluate the Skill from the repository page.
+
+## Required asset manifest
+
+- `assets/examples/desert-noir-phone-wallpaper.webp`
+- `assets/examples/cinematic-americana-desktop-wallpaper.webp`
+- `assets/examples/technicolor-dream-film-poster.webp`
+- `assets/examples/intimate-americana-music-poster.webp`
+- `assets/examples/coastal-painterly-portfolio-web.webp`
+- `assets/examples/technicolor-dream-shop-web.webp`
+
+## Acceptance contract
+
+- Six decodable WebP images exist at the manifest paths.
+- Wallpapers, posters/images, and website-direction mockups each have two examples.
+- The gallery represents Desert Noir, Cinematic Americana, Technicolor Dream, Intimate Americana, and Coastal Painterly.
+- Every case has a Chinese-first bilingual brief, design decisions, capability proof, and expandable generation prompt.
+- All relative image links resolve from `README.md`.
+- No example contains celebrity likeness, official artwork, logos, lyrics, official merchandise, or a copied cover composition.
+- `craft-cinematic-americana` continues to pass the official structural validator.
+
+## Asset inspection
+
+| Asset | Dimensions | Size | Visual and text checks | Verdict |
+|---|---:|---:|---|---|
+| Desert Noir phone wallpaper | Pending | Pending | Pending | Pending |
+| Cinematic Americana desktop wallpaper | Pending | Pending | Pending | Pending |
+| Technicolor Dream film poster | Pending | Pending | Pending | Pending |
+| Intimate Americana music poster | Pending | Pending | Pending | Pending |
+| Coastal Painterly portfolio web mockup | Pending | Pending | Pending | Pending |
+| Technicolor Dream shop web mockup | Pending | Pending | Pending | Pending |
+
+## Final verification
+
+- Manifest count: Pending
+- README `<details>` count: Pending
+- README link check: Pending
+- Skill validator: Pending
+- Remote GitHub rendering: Pending
