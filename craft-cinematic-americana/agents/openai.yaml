@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Americana"
+  short_description: "Create original cinematic Americana visuals"
+  default_prompt: "Use $craft-cinematic-americana to turn this mood into an original wallpaper, image, poster, or website direction."
