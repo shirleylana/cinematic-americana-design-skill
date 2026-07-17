@@ -31,8 +31,8 @@ Before this update, `README.md` is English-only and contains no rendered example
 | Cinematic Americana desktop wallpaper | 1586×992 | 157,002 B | Monumental symmetry, calm icon edges, isolated chrome chair, and restrained red evidence; no text or protected material | Pass after one timed-out generation retry |
 | Technicolor Dream film poster | 1024×1536 | 89,784 B | Exact title; clear hierarchy; travel-window, flowers, moon, and turquoise/coral/cream anchors; original person-free composition | Pass |
 | Intimate Americana music poster | 1024×1536 | 182,992 B | Exact title; quiet literary hierarchy; porch, candle, denim, empty chair, and anonymous archive evidence; no protected material | Pass |
-| Coastal Painterly portfolio web mockup | Pending | Pending | Pending | Pending |
-| Technicolor Dream shop web mockup | Pending | Pending | Pending | Pending |
+| Coastal Painterly portfolio web mockup | 1586×992 | 239,342 B | Clear navigation, split hero, editorial rhythm, readable copy, open horizon, painted mask, and faded red/teal anchors | Pass |
+| Technicolor Dream shop web mockup | 1568×1003 | 165,518 B | Clear shop hierarchy, exact primary labels, readable fictional copy, postcard storytelling, and consistent cream/coral/turquoise system | Pass |
 
 ## Final verification
 
