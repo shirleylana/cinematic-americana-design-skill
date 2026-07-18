@@ -62,6 +62,18 @@ This installable Codex Skill is designed with Chinese-speaking users in mind. It
 | 三档辨识强度 / Three Resonance Levels | `subtle`、`recognizable`、`concentrated`，可控制文化参照的明显程度 | `subtle`, `recognizable`, and `concentrated` control how strongly the reference is felt |
 | 反模板检查 / Anti-generic Check | 防止结果只剩棕榈树、胶片颗粒、复古滤镜或通用旅行广告 | Rejects results that collapse into palm trees, film grain, retro filters, or generic travel advertising |
 
+## 为中文用户优化 / Optimized for Chinese Users
+
+- **理解中文圈表达：** 在设计语境里，`打雷感`、`雷味`、`拉娜感` 会被识别为 Lana Del Rey-adjacent 美学，不会被误画成真实闪电；只有明确出现“雷暴、闪电、天气”等词时才加入雷雨。
+- **中文说明 + 英文 Prompt：** 默认用中文解释设计判断，同时保留适合图像生成工具的英文最终 Prompt。
+- **一句话直接生成：** 用户说“直接生成”“不要问”时，Skill 会自动推断可逆参数并立即执行，而不是先进行冗长访谈。
+- **生成后再检查：** 实际检查谱系辨识、叙事矛盾、媒介功能、文字准确性、反模板约束和原创性；单一问题最多针对性重试一次。
+
+- **Understands Chinese fan shorthand:** In a design context, terms such as `打雷感`, `雷味`, and `拉娜感` map to Lana Del Rey-adjacent aesthetics rather than literal lightning. Storm weather appears only when explicitly requested.
+- **Chinese guidance + English prompts:** Design decisions are explained in Chinese while final image-generation prompts remain tool-friendly English.
+- **One-line direct generation:** When the user says “generate directly” or “do not ask,” reversible defaults are inferred and execution starts immediately.
+- **Artifact-first quality check:** The actual result is checked for profile recognition, narrative tension, medium function, text accuracy, anti-generic constraints, and originality, with at most one targeted retry.
+
 ---
 
 ## 案例 1：Desert Noir 手机壁纸
@@ -381,6 +393,12 @@ Copy the `craft-cinematic-americana` folder into your Codex Skills directory:
 Make sure `SKILL.md` sits directly inside that folder; avoid a duplicated nested directory.
 
 ## 使用示例 / Example Prompts
+
+**中文快捷生成 / Chinese quick generation**
+
+```text
+用 $craft-cinematic-americana 直接生成一张有打雷感的 iPhone 壁纸：忧郁夏日、无人、无文字。不要问，直接给我结果。
+```
 
 **手机壁纸 / Phone wallpaper**
 

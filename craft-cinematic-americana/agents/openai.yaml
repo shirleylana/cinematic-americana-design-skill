@@ -1,4 +1,4 @@
 interface:
-  display_name: "Cinematic Americana"
-  short_description: "Create original cinematic Americana visuals"
-  default_prompt: "Use $craft-cinematic-americana to turn this mood into an original wallpaper, image, poster, or website direction."
+  display_name: "电影感美式复古 / Cinematic Americana"
+  short_description: "面向中文用户生成原创电影感壁纸、海报与网站视觉方向"
+  default_prompt: "使用 $craft-cinematic-americana，把我的中文情绪描述直接转成原创壁纸、海报或网站视觉。"

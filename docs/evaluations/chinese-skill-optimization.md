@@ -30,4 +30,17 @@ With the optimization, the same request must:
 
 ## Forward-test result
 
-Pending implementation.
+The same request was run in a fresh context with the optimized Skill.
+
+- **Intent normalization:** `打雷感` was treated as Chinese fan shorthand; the generated image contains no lightning, thundercloud, or storm.
+- **Execution:** the agent did not interview the user and generated a real 853×1844 iPhone wallpaper.
+- **Language:** the delivered explanation was Chinese; the prompt sent to the image-generation tool was English.
+- **Profile and resonance:** `Cinematic Americana` · `concentrated`.
+- **Narrative contradiction:** luxury isolated inside emotionally empty suburbia after summer's ritual has ended.
+- **Composition anchor:** monumental person-free symmetry, low horizon, lower-middle focal relationship, and calm upper clock zone.
+- **Setting/object anchor:** deserted pool, closed faded red-and-cream umbrella, empty loungers, stucco wall, and cypress trees.
+- **Color/process anchor:** faded sky blue, white, deep navy shadow, restrained lipstick red, warm limestone, subtle grain, halation, and optical softness.
+- **Anti-generic constraint:** reject resort advertising, tropical-vacation glamour, and the palms-plus-grain cliché.
+- **Originality and function:** no people, text, watermark, protected material, or copied cover structure; clock and gesture safe zones survived generation.
+
+Result: **Pass.** Every item in the regression contract was satisfied.
